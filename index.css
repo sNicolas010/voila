@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    color:white;
+    text-decoration: none;
+}
+nav{
+    list-style:none;
+}
+nav li{
+    display: inline-block;
+    padding: 0px 20px;
+}
+nav li a{
+    transition: all 0.3s ease 0s;
+    background-color: transparent;
+}
+nav li a:hover{
+    color: #0088a9;
+}
+header{
+    background: linear-gradient(to right, white, #0063a5);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 10%;
+    height:10%;
+}
+body{
+    background-color: #24252A;
+    max-height: fit-content;
+}
+img{
+  align-self: center;
+  cursor:pointer;
+  width: 250px;
+  height: 100px;
+  transform: scale(1.6); /* Aumenta 20% sem afetar o layout do header */
+  transform-origin: center; /* Centraliza o crescimento */
+}
+img:hover{
+  transition: all 0.3s ease 0s;
+  transform: scale(1.7); /* Aumenta 20% sem afetar o layout do header */
+}
+
+button{
+  padding: 9px 25px;
+  background-color: rgb(0, 159, 233);
+  border:none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease 0s;
+  margin: 0 10px;
+  justify-self: end;
+}
+button.two{
+    background-color: white;
+    color:black;
+
+}
+button:hover{
+    background-color: rgba(0, 159, 233, 0.651);
+}
+button.two:hover{
+    background-color: rgba(255, 255, 255, 0.671);
+}
